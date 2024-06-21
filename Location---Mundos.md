@@ -1,0 +1,1 @@
+Se muestran las caracteristicas de los mundos , sus residentes, dimensiones 
