@@ -1,0 +1,1 @@
+Se muestra el listado de personajes de la serie animada Rick and Morty
